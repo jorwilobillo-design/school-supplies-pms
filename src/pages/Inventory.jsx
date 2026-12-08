@@ -432,12 +432,39 @@ export default function Inventory() {
             size={18}
             style={{ position: "absolute", left: "14px", top: "50%", transform: "translateY(-50%)", color: "#94a3b8" }}
           />
-          <input
-            type="text"
-            placeholder="Search by product code, description, or unit..."
-            value={searchTerm}
-            onChange={(e) => setSearchTerm(e.target.value)}
-            style={searchInputStyle}
+         <input
+  type="text"
+  aria-label="Search products by code, description, or unit"
+  placeholder="Search by product code, description, or unit..."
+  value={searchTerm}
+  onChange={(e) => setSearchTerm(e.target.value)}
+  style={{ ...searchInputStyle, paddingRight: "44px" }}
+/>
+{searchTerm !== "" && (
+  <button
+    type="button"
+    aria-label="Clear product search"
+    title="Clear search"
+    onClick={() => setSearchTerm("")}
+    style={{
+      position: "absolute",
+      right: "6px",
+      top: "50%",
+      transform: "translateY(-50%)",
+      display: "grid",
+      placeItems: "center",
+      width: "32px",
+      height: "32px",
+      border: "none",
+      borderRadius: "8px",
+      backgroundColor: "#f1f5f9",
+      color: "#475569",
+      cursor: "pointer",
+    }}
+  >
+    <X size={16} aria-hidden="true" />
+  </button>
+)}
           />
         </div>
         <div style={{ fontSize: "13px", fontWeight: "600", color: "#64748b" }}>
