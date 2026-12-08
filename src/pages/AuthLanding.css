@@ -1,0 +1,184 @@
+.hope-landing {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f6f8fc;
+  color: #15233a;
+  font-family: system-ui, sans-serif;
+}
+
+.hope-landing a { text-decoration: none; }
+.hope-landing :focus-visible { outline: 3px solid #087da9; outline-offset: 3px; }
+.hope-header { background: #fff; border-bottom: 1px solid #dfe7ef; }
+.hope-nav, .hope-main {
+  width: min(100%, 1320px);
+  margin-inline: auto;
+  padding-inline: clamp(16px, 5vw, 64px);
+}
+.hope-nav, .hope-brand, .hope-actions { display: flex; align-items: center; gap: 12px; }
+.hope-nav { justify-content: space-between; padding-block: 12px; }
+.hope-brand { color: inherit; font-size: clamp(15px, 2vw, 21px); font-weight: 750; }
+.hope-brand img { flex: none; object-fit: contain; }
+.hope-actions { flex-wrap: wrap; }
+.hope-main { flex: 1; display: grid; align-items: center; padding-block: clamp(48px, 9vw, 118px); }
+.hope-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: clamp(30px, 6vw, 88px);
+}
+.hope-intro h1 { margin: 0; font-size: clamp(38px, 4.6vw, 68px); font-weight: 800; line-height: 1.05; letter-spacing: -.045em; }
+.hope-intro h1 span { display: block; color: #185da8; }
+.hope-intro p { max-width: 46ch; margin: 24px 0 30px; color: #52627a; font-size: clamp(17px, 1.6vw, 21px); line-height: 1.6; }
+.hope-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 9px 16px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.hope-button:not(:disabled) { cursor: pointer; }
+.hope-button:not(:disabled):hover { filter: brightness(.94); }
+.hope-button:disabled { opacity: .65; }
+.hope-primary { background: #243fa4; color: #fff; }
+.hope-secondary { background: #fff; color: #15233a; border-color: #dbe3ed; }
+.hope-plain { color: #15233a; }
+.hope-dashboard {
+  overflow: hidden;
+  border: 1px solid #e3e9f2;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 18px 40px #1b407418;
+}
+.hope-dashboard h2 { margin: 0; padding: 16px 20px; font-size: 15px; font-weight: 700; color: #fff; background: linear-gradient(110deg, #193478, #2553ad); }
+.hope-preview-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; padding: 16px; }
+.hope-feature { padding: 15px; min-height: 124px; border: 1px solid #e2e8f2; border-radius: 12px; background: #f7f9fc; }
+.hope-feature-icon { display: inline-grid; place-items: center; width: 37px; height: 37px; margin-bottom: 10px; border-radius: 9px; background: #e0ecff; color: #1d4c96; }
+.hope-feature:nth-child(2) .hope-feature-icon { background: #d9f4e6; color: #17694b; }
+.hope-feature:nth-child(3) .hope-feature-icon { background: #fff0cf; color: #805108; }
+.hope-feature:nth-child(4) .hope-feature-icon { background: #ede6ff; color: #6244a3; }
+.hope-feature h3 { margin: 0; font-weight: 750; }
+.hope-feature p { margin: 4px 0 0; font-size: 13px; color: #52627a; }
+.hope-footer { border-top: 1px solid #dfe7ef; padding: 20px; text-align: center; color: #52627a; font-size: 14px; }
+
+.hope-dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(480px, calc(100% - 24px));
+  max-height: calc(100dvh - 24px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid #e2e8f2;
+  border-radius: 18px;
+  padding: clamp(20px, 5vw, 30px);
+  background: #fff;
+  color: #15233a;
+  box-shadow: 0 25px 80px #14233d38;
+}
+.hope-dialog::backdrop { background: #14233d88; backdrop-filter: blur(4px); }
+.hope-dialog h2 { margin: 0 36px 0 0; font-size: 26px; font-weight: 790; }
+.hope-close { position: absolute; top: 17px; right: 17px; padding: 8px; border-radius: 9px; cursor: pointer; }
+.hope-close:hover { background: #eef3fa; }
+.hope-subtitle { margin: 4px 0 18px; color: #52627a; }
+.hope-portals { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 0 0 16px; }
+.hope-portals legend { margin-bottom: 6px; font-size: 14px; font-weight: 650; }
+.hope-portals button { padding: 8px; border: 1px solid #dbe3ed; border-radius: 8px; cursor: pointer; }
+.hope-portals button[aria-pressed="true"] { background: #e7efff; border-color: #91abe9; color: #203a95; font-weight: 700; }
+.hope-form, .hope-fields, .hope-form label { display: grid; gap: 12px; }
+.hope-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.hope-full { grid-column: 1 / -1; }
+.hope-form label { gap: 5px; font-size: 14px; font-weight: 650; }
+.hope-form input { width: 100%; min-width: 0; min-height: 42px; border: 1px solid #ccd8e6; border-radius: 8px; padding: 8px 10px; font-weight: 400; }
+.hope-divider { display: flex; gap: 12px; align-items: center; margin-block: 14px; color: #52627a; }
+.hope-divider::before, .hope-divider::after { content: ""; flex: 1; border-top: 1px solid #dbe3ed; }
+.hope-google { width: 100%; }
+.hope-switch { margin: 14px 0 0; text-align: center; color: #52627a; font-size: 14px; }
+.hope-switch a { color: #2347a2; text-decoration: underline; }
+.hope-error, .hope-success { padding: 9px 12px; margin-bottom: 12px; border-radius: 8px; font-size: 14px; }
+.hope-error { color: #a62020; background: #fff0f0; }
+.hope-success { color: #17694b; background: #e8f8ed; }
+
+@media (max-width: 760px) {
+  .hope-hero { grid-template-columns: 1fr; }
+}
+@media (max-width: 400px) {
+  .hope-nav { gap: 6px; }
+  .hope-nav .hope-actions { gap: 4px; }
+  .hope-nav .hope-button { padding-inline: 8px; font-size: 14px; }
+  .hope-brand img { width: 32px; height: 32px; }
+  .hope-feature { padding: 10px; }
+}
+
+/* Shared visual palette for the public account pages. */
+.hope-landing {
+  --hope-ink: #1c302b;
+  --hope-muted: #52665e;
+  --hope-paper: #fffdf7;
+  --hope-line: #dedfd5;
+  --hope-forest: #153b32;
+  --hope-gold: #e8bf73;
+  color: var(--hope-ink);
+  background: radial-gradient(ellipse at 8% 28%, #fdfaf1, transparent 52%), #f1f2eb;
+}
+.hope-landing :focus-visible { outline-color: #a46616; }
+.hope-header { background: var(--hope-paper); border-color: var(--hope-line); }
+.hope-nav { min-height: 72px; }
+.hope-intro h1 {
+  max-width: 12ch;
+  font-family: Georgia, serif;
+  font-size: clamp(48px, 6.4vw, 92px);
+  font-weight: 500;
+  letter-spacing: -.06em;
+  line-height: .99;
+}
+.hope-intro h1 span { color: #2f6955; }
+.hope-intro p, .hope-feature p, .hope-subtitle, .hope-switch, .hope-footer { color: var(--hope-muted); }
+.hope-primary { background: var(--hope-forest); }
+.hope-plain, .hope-secondary { color: var(--hope-ink); }
+.hope-secondary { background: var(--hope-paper); border-color: #cdd6ca; }
+.hope-button, .hope-portals button, .hope-form input { transition: background-color .16s ease, border-color .16s ease; }
+.hope-dashboard { background: var(--hope-paper); border-color: var(--hope-line); box-shadow: 0 24px 54px #203a2820; }
+.hope-dashboard h2 { background: var(--hope-forest); color: var(--hope-paper); }
+.hope-dashboard h2::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 9px;
+  border-radius: 50%;
+  background: var(--hope-gold);
+}
+.hope-preview-grid { gap: 10px; padding: 18px 18px 12px; }
+.hope-feature { min-height: 118px; background: #f4f5ee; border-color: #e3e6da; }
+.hope-feature-icon, .hope-feature:nth-child(4) .hope-feature-icon { background: #e0eedf; color: #2e6550; }
+.hope-preview-caption { padding: 0 18px 16px; color: var(--hope-muted); font-size: 12px; }
+.hope-footer { border-color: var(--hope-line); }
+.hope-dialog {
+  background: var(--hope-paper);
+  color: var(--hope-ink);
+  border: 1px solid var(--hope-line);
+  border-top: 4px solid var(--hope-gold);
+}
+.hope-dialog::backdrop { background: #162c28a3; backdrop-filter: blur(5px); }
+.hope-dialog-brand { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; font-size: 14px; font-weight: 750; }
+.hope-dialog-brand img { object-fit: contain; }
+.hope-dialog h2 { font-family: Georgia, serif; font-weight: 600; font-size: clamp(28px, 4vw, 36px); line-height: 1.12; }
+.hope-portals button[aria-pressed="true"] { background: #e4efe6; border-color: #87a595; color: var(--hope-forest); }
+.hope-portals button, .hope-form input { border-color: #cdd6ca; }
+.hope-form input { background: #fff; }
+.hope-switch a { color: #285b48; }
+@media (max-width: 400px) {
+  .hope-nav .hope-actions { gap: 4px; }
+  .hope-nav .hope-button { padding-inline: 8px; font-size: 13px; }
+  .hope-nav .hope-brand { gap: 5px; }
+  .hope-fields { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hope-button, .hope-portals button, .hope-form input { transition: none; }
+}
