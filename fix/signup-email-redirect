@@ -1,0 +1,7 @@
+## Summary
+- Set an explicit email confirmation redirect for email/password signup.
+- Use the origin where signup starts so requests from Vercel return to the live site.
+
+## Verification
+- [x] Updated JSX passed syntax validation.
+- [ ] After deployment, register a test account, open a fresh confirmation email, and verify that it returns to the live HopePMS site.
