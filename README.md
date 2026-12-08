@@ -55,7 +55,7 @@ The **Hope, Inc. Product Management System (HopePMS)** is a specialized web-base
 * **FAJARDO, Luis Kenneth**
 * **OVIEDO, Cyrille Paula**
 * **MANONGDO, Kengi**
-* **Kim, Eljhon**
+* **KIM, Eljhon**
 
 
 **Course:** CICS_Petition  
