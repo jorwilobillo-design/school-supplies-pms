@@ -5,7 +5,7 @@
 
 ## 🌐 Live Prototype
 Access the deployed application here:
-**(https://hopedb-pms.vercel.app)**
+**(school-supplies-pms-omega.vercel.app)**
 
 ---
 
