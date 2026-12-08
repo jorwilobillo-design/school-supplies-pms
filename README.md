@@ -5,7 +5,7 @@
 
 ## 🌐 Live Prototype
 Access the deployed application here:
-**(school-supplies-pms-omega.vercel.app)**
+**(https://chool-supplies-pms-omega.vercel.app)**
 
 ---
 
