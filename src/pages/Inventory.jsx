@@ -467,7 +467,9 @@ export default function Inventory() {
             ) : filteredProducts.length === 0 ? (
               <tr>
                 <td colSpan={6} style={{ padding: "40px", textAlign: "center", color: "#94a3b8" }}>
-                  No products found.
+                  {products.length === 0
+                    ? "There are no active products in the inventory yet."
+                    : "No products match your search. Try a different code, description, or unit."}
                 </td>
               </tr>
             ) : (
@@ -824,7 +826,7 @@ const restoreBtnStyle = {
   color: "#15803d",
   border: "none",
   padding: "6px 12px",
-  borderRadius: "8px",
+  borderRadius: "10px",
   fontSize: "12.5px",
   fontWeight: "700",
   cursor: "pointer",
@@ -878,7 +880,7 @@ const iconBtnStyle = (color, bg) => ({
   color,
   width: "34px",
   height: "34px",
-  borderRadius: "8px",
+  borderRadius: "10px",
   display: "inline-flex",
   alignItems: "center",
   justifyContent: "center",
