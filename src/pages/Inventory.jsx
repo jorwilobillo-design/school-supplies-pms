@@ -493,6 +493,7 @@ export default function Inventory() {
                       <button
                         type="button"
                         title="Price History"
+                        aria-label={`View price history for ${item.prodcode}`}
                         onClick={() => handleViewHistory(item)}
                         style={iconBtnStyle("#475569", "#f1f5f9")}
                       >
@@ -503,6 +504,7 @@ export default function Inventory() {
                         <button
                           type="button"
                           title="Edit Product"
+                          aria-label={`Edit product ${item.prodcode}`}
                           onClick={() => openEditModal(item)}
                           style={iconBtnStyle("#185FA5", "#eff6ff")}
                         >
@@ -514,6 +516,7 @@ export default function Inventory() {
                         <button
                           type="button"
                           title="Move to Trash"
+                          aria-label={`Move product ${item.prodcode} to Trash`}
                           onClick={() => handleDelete(item.prodcode)}
                           style={iconBtnStyle("#dc2626", "#fef2f2")}
                         >
@@ -824,7 +827,7 @@ const restoreBtnStyle = {
   color: "#15803d",
   border: "none",
   padding: "6px 12px",
-  borderRadius: "8px",
+  borderRadius: "10px",
   fontSize: "12.5px",
   fontWeight: "700",
   cursor: "pointer",
@@ -878,7 +881,7 @@ const iconBtnStyle = (color, bg) => ({
   color,
   width: "34px",
   height: "34px",
-  borderRadius: "8px",
+  borderRadius: "10px",
   display: "inline-flex",
   alignItems: "center",
   justifyContent: "center",
