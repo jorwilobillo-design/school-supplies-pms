@@ -8,6 +8,7 @@ import Inventory from './pages/Inventory.jsx';
 import DeletedItems from './pages/DeletedItems.jsx';
 import Users from './pages/Users.jsx';
 import Layout from './components/Layout.jsx';
+import PasswordRecovery from "./pages/PasswordRecovery.jsx";
 
 function App() {
   const [session, setSession] = useState(null);
