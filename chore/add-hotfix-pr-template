@@ -1,0 +1,13 @@
+## Critical Issue
+- [Describe the urgent production issue]
+
+## Immediate Resolution
+- [Detail the exact patch applied]
+
+## Risk & Rollback Plan
+- **Impact Level:** [Low / Medium / High]
+- **Rollback Steps:** [How to revert if unexpected issues arise]
+
+## Verification
+- [ ] Verified fix in staging/local environment
+- [ ] Build passes cleanly (`npm run build`)
